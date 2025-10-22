@@ -44,13 +44,14 @@
             this.btnDivide = new System.Windows.Forms.Button();
             this.btnAvg = new System.Windows.Forms.Button();
             this.btnSqrt = new System.Windows.Forms.Button();
-            this.btnSquare = new System.Windows.Forms.Button();
+            this.btnPow = new System.Windows.Forms.Button();
             this.btnEquals = new System.Windows.Forms.Button();
             this.lblValue1 = new System.Windows.Forms.Label();
             this.lblValue2 = new System.Windows.Forms.Label();
             this.lblOperator = new System.Windows.Forms.Label();
             this.lblOutput = new System.Windows.Forms.Label();
             this.btnZero = new System.Windows.Forms.Button();
+            this.btnClear = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lblInstructions
@@ -212,15 +213,15 @@
             this.btnSqrt.UseVisualStyleBackColor = true;
             this.btnSqrt.Click += new System.EventHandler(this.btnSqrt_Click);
             // 
-            // btnSquare
+            // btnPow
             // 
-            this.btnSquare.Location = new System.Drawing.Point(322, 121);
-            this.btnSquare.Name = "btnSquare";
-            this.btnSquare.Size = new System.Drawing.Size(47, 54);
-            this.btnSquare.TabIndex = 16;
-            this.btnSquare.Text = "^";
-            this.btnSquare.UseVisualStyleBackColor = true;
-            this.btnSquare.Click += new System.EventHandler(this.btnSquare_Click);
+            this.btnPow.Location = new System.Drawing.Point(322, 121);
+            this.btnPow.Name = "btnPow";
+            this.btnPow.Size = new System.Drawing.Size(47, 54);
+            this.btnPow.TabIndex = 16;
+            this.btnPow.Text = "^";
+            this.btnPow.UseVisualStyleBackColor = true;
+            this.btnPow.Click += new System.EventHandler(this.btnSquare_Click);
             // 
             // btnEquals
             // 
@@ -278,18 +279,29 @@
             this.btnZero.UseVisualStyleBackColor = true;
             this.btnZero.Click += new System.EventHandler(this.btnZero_Click);
             // 
+            // btnClear
+            // 
+            this.btnClear.Location = new System.Drawing.Point(161, 267);
+            this.btnClear.Name = "btnClear";
+            this.btnClear.Size = new System.Drawing.Size(47, 54);
+            this.btnClear.TabIndex = 24;
+            this.btnClear.Text = "C";
+            this.btnClear.UseVisualStyleBackColor = true;
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+            // 
             // mainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(381, 408);
+            this.Controls.Add(this.btnClear);
             this.Controls.Add(this.btnZero);
             this.Controls.Add(this.lblOutput);
             this.Controls.Add(this.lblOperator);
             this.Controls.Add(this.lblValue2);
             this.Controls.Add(this.lblValue1);
             this.Controls.Add(this.btnEquals);
-            this.Controls.Add(this.btnSquare);
+            this.Controls.Add(this.btnPow);
             this.Controls.Add(this.btnSqrt);
             this.Controls.Add(this.btnAvg);
             this.Controls.Add(this.btnDivide);
@@ -331,13 +343,14 @@
         private System.Windows.Forms.Button btnDivide;
         private System.Windows.Forms.Button btnAvg;
         private System.Windows.Forms.Button btnSqrt;
-        private System.Windows.Forms.Button btnSquare;
+        private System.Windows.Forms.Button btnPow;
         private System.Windows.Forms.Button btnEquals;
         private System.Windows.Forms.Label lblValue1;
         private System.Windows.Forms.Label lblValue2;
         private System.Windows.Forms.Label lblOperator;
         private System.Windows.Forms.Label lblOutput;
         private System.Windows.Forms.Button btnZero;
+        private System.Windows.Forms.Button btnClear;
     }
 }
 

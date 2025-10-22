@@ -167,7 +167,7 @@ namespace Topic_9_11___Calculator
 
         private void btnMultiply_Click(object sender, EventArgs e)
         {
-            lblOperator.Text = "*";
+            lblOperator.Text = "X";
         }
 
         private void btnDivide_Click(object sender, EventArgs e)
@@ -194,6 +194,31 @@ namespace Topic_9_11___Calculator
 
         private void btnEquals_Click(object sender, EventArgs e)
         {
+            double value1, value2;
+
+            double.TryParse(lblValue1.Text, out value1);
+            double.TryParse(lblValue2.Text, out value2);
+
+            lblInstructions.Text = "Press C to continue.";
+
+            btnAdd.Enabled = false;
+            btnSubtract.Enabled = false;
+            btnDivide.Enabled = false;
+            btnMultiply.Enabled = false;
+            btnSqrt.Enabled = false;
+            btnPow.Enabled = false;
+            btnAvg.Enabled = false;
+            btnOne.Enabled = false;
+            btnTwo.Enabled = false;
+            btnThree.Enabled = false;
+            btnFour.Enabled = false;
+            btnFive.Enabled = false;
+            btnSix.Enabled = false;
+            btnSeven.Enabled = false;
+            btnEight.Enabled = false;
+            btnNine.Enabled = false;
+            btnZero.Enabled = false;
+
             if (lblOperator.Text == "?")
                 lblOutput.Text = "= invalid";
             else if (lblValue1.Text == "?")
@@ -202,9 +227,67 @@ namespace Topic_9_11___Calculator
                 lblOutput.Text = "= invalid";
             else if (lblOperator.Text == "+")
             {
-                lblOutput.Text == "= " +;
+                lblOutput.Text = "= " + (value1 + value2);
+            }
+            else if (lblOperator.Text == "-")
+            {
+                lblOutput.Text = "= " + (value1 - value2);
+            }
+            else if (lblOperator.Text == "/")
+            {
+                lblOutput.Text = "= " + (value1 / value2);
+            }
+            else if (lblOperator.Text == "X")
+            {
+                lblOutput.Text = "= " + (value1 * value2);
+            }
+            else if (lblOperator.Text == "Sqrt")
+            {
+                lblOutput.Text = "= " + (Math.Sqrt(value1));
             }
 
+            else if (lblOperator.Text == "^")
+            {
+                lblOutput.Text = "= " + (Math.Pow(value1, value2));
+            }
+
+            else if (lblOperator.Text == "^")
+            {
+                lblOutput.Text = "= " + (Math.Pow(value1, value2));
+            }
+
+            else if (lblOperator.Text == "Average")
+            {
+                lblOutput.Text = "= " + ((value1 + value2) / 2);
+            }
+        }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            lblValue1.Text = "?";
+            lblValue2.Text = "?";
+            lblOperator.Text = "?";
+            lblOutput.Text = "= ?";
+
+            lblInstructions.Text = "Select 1 or 2 numbers and select an operator";
+
+            btnAdd.Enabled = true;
+            btnSubtract.Enabled = true;
+            btnDivide.Enabled = true;
+            btnMultiply.Enabled = true;
+            btnSqrt.Enabled = true;
+            btnPow.Enabled = true;
+            btnAvg.Enabled = true;
+            btnOne.Enabled = true;
+            btnTwo.Enabled = true;
+            btnThree.Enabled = true;
+            btnFour.Enabled = true;
+            btnFive.Enabled = true;
+            btnSix.Enabled = true;
+            btnSeven.Enabled = true;
+            btnEight.Enabled = true;
+            btnNine.Enabled = true;
+            btnZero.Enabled = true;
         }
     }
 }
